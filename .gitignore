@@ -1,0 +1,12 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Datos locales pesados: conservar la estructura, no versionar eventos crudos.
+data/events/*.json
+!data/events/.gitkeep
+
+# Salidas temporales de notebooks o ejecuciones locales.
+outputs/
+figures/
